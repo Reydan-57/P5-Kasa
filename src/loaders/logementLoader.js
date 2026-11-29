@@ -6,9 +6,10 @@ function delay(ms) {
     });
 }
 
-async function logementLoader() {
-    await delay(500);
-    return logements
+function logementLoader() {
+    return {
+        logements: delay(2000).then(() => logements),
+    };
 }
 
 export default logementLoader
