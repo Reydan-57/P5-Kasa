@@ -1,7 +1,7 @@
 import logements from '../data/logements.json';
 import { useParams } from 'react-router-dom';
-import NotFound from './NotFound.jsx';
-import Slideshow from '../components/Slideshow.jsx';
+import NotFound from './not_found/NotFound.jsx';
+import Slideshow from '../components/slideshow/Slideshow.jsx';
 
 function Logement() {
     const { id } = useParams();

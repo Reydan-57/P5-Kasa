@@ -1,0 +1,52 @@
+@use "../../styles/variables" as v;
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 50px 60px;
+    background-color: #F6f6f6;
+    border-radius: 25px;
+    padding: 56px 50px;
+    margin-top: 43px;
+
+    .card-link {
+        text-decoration: none;
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            gap: 10px;
+            width: auto;
+            height: auto;
+            min-height: 340px;
+            border-radius: 10px;
+            background-size: cover;
+            background-position: center;
+
+            h2 {
+                margin: 20px;
+                font-size: 18px;
+                font-weight: 700;
+                color: #FFFFFF;
+                line-height: 1.43;
+            }
+        }
+    }
+}
+
+@media (max-width: v.$breakpoint-mobile) {
+    .card-container {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 335px), 1fr));
+        padding: 0;
+        gap: 20px;
+        background: none;
+        margin-top: 22px;
+
+        .card-link {
+            .card {
+                min-height: 255px;
+            }
+        }
+    }
+}

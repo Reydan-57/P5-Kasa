@@ -1,3 +1,5 @@
+import './banner.scss'
+
 function Banner({ title, className }) {
     return (
         <div

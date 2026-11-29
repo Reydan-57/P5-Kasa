@@ -1,3 +1,5 @@
+import './card.scss'
+
 function Card({ logement }) {
     return (
         <div className="card"

@@ -2,7 +2,7 @@ import { createBrowserRouter } from 'react-router-dom'
 import App from '../App.jsx'
 import Home from '../pages/Home.jsx'
 import About from '../pages/About.jsx'
-import NotFound from '../pages/NotFound.jsx'
+import NotFound from '../pages/not_found/NotFound.jsx'
 import Logement from '../pages/Logement.jsx'
 import logementLoader from '../loaders/logementLoader.js'
 

@@ -1,0 +1,93 @@
+@use "../../styles/variables" as v;
+
+.about-collapse {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 38px 108px;
+}
+
+.collapse {
+    background-color: rgba(246, 246, 246, 0.45);
+    border-radius: 5px;
+
+    .collapse-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding: 10px 15px;
+        background-color: v.$primary-color;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+
+        h3 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 700;
+            color: #FFFFFF;
+            line-height: 1.43;
+        }
+
+        .collapse-arrow {
+            width: 24px;
+            height: 14px;
+            transition: transform 0.4s ease;
+
+            &.open {
+                transform: rotate(180deg);
+            }
+        }
+    }
+}
+
+.collapse-content {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.4s ease;
+
+    p {
+        padding: 25px 20px;
+    }
+
+    &.open {
+        max-height: 300px;
+        opacity: 1;
+    }
+}
+
+@media (max-width: v.$breakpoint-mobile) {
+
+    .about-collapse {
+        margin: 0;
+        margin-top: 29px;
+        gap: 20px;
+    }
+
+    .collapse {
+        .collapse-header {
+            h3 {
+                font-size: 13px;
+            }
+
+            .collapse-arrow {
+                width: 16px;
+                height: 10px;
+            }
+        }
+
+        .collapse-content {
+
+            p {
+                padding: 13px 20px;
+            }
+
+            &.open {
+                max-height: 400px;
+
+            }
+        }
+    }
+}
