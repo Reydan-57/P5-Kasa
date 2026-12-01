@@ -8,17 +8,17 @@ h1 {
    margin-bottom: 30px;
 }
 
-.secondary-logement-container {
+.secondary-accommodation-container {
     display: flex;
     flex-direction: column;
 
-    .logement-header-content,
-    .logement-content {
+    .accommodation-header-content,
+    .accommodation-content {
         display: flex;
         justify-content: space-between;
     }
 
-    // .logement-content {
+    // .accommodation-content {
         
 
     // }
@@ -29,18 +29,18 @@ h1 {
         color: v.$primary-color;
     }
 
-    .logement-info p {
+    .accommodation-info p {
         font-size: 18px;
         font-weight: 500;
         color: #000000;
     }
 
-    .logement-tag {
+    .accommodation-tag {
         margin-top: 20px;
     }
 }
 
-.logement-collapse {
+.accommodation-collapse {
     display: flex;
     gap: 76px;
     margin-top: 24px;

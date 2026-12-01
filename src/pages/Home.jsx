@@ -5,7 +5,7 @@ import Skeleton from '../components/skeleton/Skeleton';
 import { Suspense } from 'react';
 
 function Home() {
-    const { logements } = useLoaderData();
+    const { accommodations } = useLoaderData();
     const tableau = Array.from({ length: 6 });
     return (
         <div>
@@ -19,12 +19,12 @@ function Home() {
                         <Skeleton key={index} />
                     ))}
                 </div>}>
-                <Await resolve={logements}>
-                    {(logementsData) => (
+                <Await resolve={accommodations}>
+                    {(accommodationsData) => (
                         <div className="card-container">
-                            {logementsData.map((logement) => (
-                                <Link className="card-link" key={logement.id} to={`/logement/${logement.id}`}>
-                                    <Card logement={logement} />
+                            {accommodationsData.map((accommodation) => (
+                                <Link className="card-link" key={accommodation.id} to={`/accommodation/${accommodation.id}`}>
+                                    <Card accommodation={accommodation} />
                                 </Link>
                             ))}
                         </div>

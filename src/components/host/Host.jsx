@@ -1,7 +1,7 @@
 import './host.scss'
 
-function Host({ logement }) {
-    const hostName = logement.host.name;
+function Host({ accommodation }) {
+    const hostName = accommodation.host.name;
     const nameParts = hostName.split(' ');
 
     return (
@@ -10,7 +10,7 @@ function Host({ logement }) {
                 <p>{nameParts[0]}</p>
                 <p>{nameParts[1]}</p>
             </div>
-            <img src={logement.host.picture} alt={hostName} className='host-picture' />
+            <img src={accommodation.host.picture} alt={hostName} className='host-picture' />
         </div>
     );
 }

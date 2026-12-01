@@ -3,8 +3,8 @@ import App from '../App.jsx'
 import Home from '../pages/Home.jsx'
 import About from '../pages/about/About.jsx'
 import NotFound from '../pages/not_found/NotFound.jsx'
-import Logement from '../pages/logement/Logement.jsx'
-import logementLoader from '../loaders/logementLoader.js'
+import Accommodation from '../pages/accommodation/Accommodation.jsx'
+import accommodationLoader from '../loaders/accommodationLoader.js'
 
 const router = createBrowserRouter([
     {
@@ -13,7 +13,7 @@ const router = createBrowserRouter([
         children: [
             {
                 index: true,
-                loader: logementLoader,
+                loader: accommodationLoader,
                 element: <Home />
             },
             {
@@ -21,8 +21,8 @@ const router = createBrowserRouter([
                 element: <About />
             },
             {
-                path: 'logement/:id',
-                element: <Logement />
+                path: 'accommodation/:id',
+                element: <Accommodation />
             },
             {
                 path: '*',
