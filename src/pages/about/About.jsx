@@ -1,5 +1,6 @@
-import Banner from '../components/banner/Banner';
-import Collapse from '../components/collapse/Collapse';
+import Banner from '../../components/banner/Banner';
+import Collapse from '../../components/collapse/Collapse';
+import './about.scss'
 
 function About() {
     return (

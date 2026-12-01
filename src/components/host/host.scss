@@ -1,0 +1,24 @@
+@use "../../styles/variables" as v;
+
+.host-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+
+    .host-name {
+        p {
+            text-align: right;
+            font-size: 18px;
+            font-weight: 500;
+            color: v.$primary-color;
+        }
+    }
+
+    .host-picture {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+}

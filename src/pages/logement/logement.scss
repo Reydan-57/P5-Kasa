@@ -1,0 +1,54 @@
+@use "../../styles/variables" as v;
+
+h1 {
+    margin: 0;
+}
+
+.slideshow {
+   margin-bottom: 30px;
+}
+
+.secondary-logement-container {
+    display: flex;
+    flex-direction: column;
+
+    .logement-header-content,
+    .logement-content {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    // .logement-content {
+        
+
+    // }
+
+    h1 {
+        font-size: 36px;
+        font-weight: 500;
+        color: v.$primary-color;
+    }
+
+    .logement-info p {
+        font-size: 18px;
+        font-weight: 500;
+        color: #000000;
+    }
+
+    .logement-tag {
+        margin-top: 20px;
+    }
+}
+
+.logement-collapse {
+    display: flex;
+    gap: 76px;
+    margin-top: 24px;
+
+    .collapse {
+        width: 100%;
+    }
+}
+
+
+// @media (max-width: v.$breakpoint-mobile) 

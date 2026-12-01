@@ -1,0 +1,16 @@
+@use "../../styles/variables" as v;
+
+.tag-container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background-color: v.$primary-color;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+}

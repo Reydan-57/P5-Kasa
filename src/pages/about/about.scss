@@ -1,0 +1,17 @@
+@use "../../styles/variables" as v;
+
+.about-collapse {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 38px 108px;
+}
+
+@media (max-width: v.$breakpoint-mobile) {
+
+    .about-collapse {
+        margin: 0;
+        margin-top: 29px;
+        gap: 20px;
+    }
+}

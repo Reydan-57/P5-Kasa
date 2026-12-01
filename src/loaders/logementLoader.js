@@ -8,7 +8,7 @@ function delay(ms) {
 
 function logementLoader() {
     return {
-        logements: delay(2000).then(() => logements),
+        logements: delay(500).then(() => logements),
     };
 }
 

@@ -1,0 +1,20 @@
+@use "../../styles/variables" as v;
+
+.star-filled, .star, .fa-star {
+    width: 24px;
+    height: 24px;
+}
+
+.star-filled {
+    color: v.$primary-color;
+}
+
+.star {
+    color: #E3E3E3;
+}
+
+.rating {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
