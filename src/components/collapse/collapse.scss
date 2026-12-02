@@ -4,7 +4,7 @@
     display: flex;
     flex-direction: column;
     border-radius: 5px;
-    
+
     .collapse-header {
         display: flex;
         justify-content: space-between;
@@ -15,20 +15,17 @@
         border-radius: 10px;
         border: none;
         cursor: pointer;
-        
-        h3 {
-            margin: 0;
-            font-size: 24px;
-            font-weight: 700;
-            color: #FFFFFF;
-            line-height: 1.43;
-        }
-        
+        font-size: 24px;
+        font-weight: 700;
+        color: #FFFFFF;
+        line-height: 1.43;
+
+
         .collapse-arrow {
             width: 24px;
             height: 14px;
             transition: transform 0.4s ease;
-            
+
             &.open {
                 transform: rotate(180deg);
             }
@@ -43,8 +40,12 @@
     opacity: 0;
     transition: max-height 0.4s ease, opacity 0.4s ease;
 
-    p {
+    p,
+    ul {
         padding: 25px 20px;
+    }
+
+    ul {
         list-style: none;
     }
 
@@ -59,9 +60,7 @@
 
     .collapse {
         .collapse-header {
-            h3 {
-                font-size: 13px;
-            }
+            font-size: 13px;
 
             .collapse-arrow {
                 width: 16px;
@@ -71,7 +70,8 @@
 
         .collapse-content {
 
-            p {
+            p,
+            ul {
                 padding: 13px 20px;
             }
 

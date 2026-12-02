@@ -35,13 +35,15 @@ function Accommodation() {
                 <div className='accommodation-collapse'>
                     <Collapse
                         title="Description"
-                        content={accommodation.description}
+                        content={<p>{accommodation.description}</p>}
                     />
                     <Collapse
                         title="Équipements"
-                        content={equipments.map((equipment, index) => (
-                            <li key={index}> {equipment}</li>
-                        ))}
+                        content={<ul>
+                            {equipments.map((equipment, index) => (
+                                <li key={index}> {equipment}</li>
+                            ))}
+                        </ul>}
                     />
                 </div>
             </div>

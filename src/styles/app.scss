@@ -6,8 +6,15 @@ body {
     font-family: 'Montserrat', sans-serif;
 }
 
-p {
+button {
+    font-family: inherit;
+}
+
+h3, p, ul {
     margin: 0;
+}
+
+p, ul {
     color: #000000;
     line-height: 1.43;
 }

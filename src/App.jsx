@@ -9,7 +9,9 @@ function App() {
     <>
       <div className="container">
         <Header />
-        <Outlet />
+        <main>
+          <Outlet />
+        </main>
       </div>
       <Footer />
     </>

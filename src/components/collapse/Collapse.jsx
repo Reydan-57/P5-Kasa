@@ -6,13 +6,15 @@ function Collapse({ title, content }) {
     const [isOpen, setIsOpen] = useState(false);
     return (
         <div className="collapse">
-            <button className="collapse-header" onClick={() => setIsOpen(!isOpen)}>
-                <h3>{title}</h3>
-                <img className={`collapse-arrow ${isOpen ? 'open' : ''}`} src={arrow} alt="" />
-            </button>
-                <div className={`collapse-content ${isOpen ? 'open' : ''}`}>
-                    <p>{content}</p>
-                </div>
+            <h3>
+                <button className="collapse-header" aria-expanded={isOpen} onClick={() => setIsOpen(!isOpen)}>
+                    {title}
+                    <img className={`collapse-arrow ${isOpen ? 'open' : ''}`} src={arrow} alt="" />
+                </button>
+            </h3>
+            <div className={`collapse-content ${isOpen ? 'open' : ''}`}>
+                {content}
+            </div>
         </div>
     );
 }

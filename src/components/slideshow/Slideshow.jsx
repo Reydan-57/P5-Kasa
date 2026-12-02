@@ -16,10 +16,10 @@ function Slideshow({ pictures }) {
     }
     return (
         <div className="slideshow">
-            <img src={pictures[currentIndex]} alt="Slideshow Image" />
+            <img src={pictures[currentIndex]} alt={`Photo ${currentIndex + 1} du logement`} />
             {pictures.length >= 2 && <>
-                <button className="left-button" onClick={prevSlide}><img src={arrow} alt=""/></button>
-                <button className="right-button" onClick={nextSlide}><img src={arrow} alt=""/></button>
+                <button aria-label="Photo précédente" className="left-button" onClick={prevSlide}><img src={arrow} alt=""/></button>
+                <button aria-label="Photo suivante" className="right-button" onClick={nextSlide}><img src={arrow} alt=""/></button>
                 <p>{`${currentIndex + 1}/${pictures.length}`}</p>
             </>}
         </div>

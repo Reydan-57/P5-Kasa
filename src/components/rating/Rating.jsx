@@ -9,13 +9,13 @@ function Rating({ accommodation }) {
 
     for (let i = 1; i <= 5; i++) {
         stars.push(
-            <span key={i} className={i <= rating ? "star-filled" : "star"}>
+            <span aria-hidden="true" key={i} className={i <= rating ? "star-filled" : "star"}>
                 {starIcon}
             </span>
         );
     }
 
-    return <div className="rating">{stars}</div>;
+    return <div role="img" className="rating" aria-label={`Note : ${rating} sur 5`}>{stars}</div>;
 }
 
 export default Rating;
