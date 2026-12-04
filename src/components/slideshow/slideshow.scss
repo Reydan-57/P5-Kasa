@@ -12,6 +12,7 @@
     }
 
     button {
+        padding: 0;
         position: absolute;
         border: none;
         background: none;
@@ -19,15 +20,15 @@
         transform: translateY(-50%);
 
         >img {
-            width: 24px;
-            height: 14px;
+            width: 79px;
+            height: 46px;
 
         }
     }
 
     .left-button {
         top: 50%;
-        left: 20px;
+        left: 15px;
 
         >img {
             transform: rotate(270deg);
@@ -36,7 +37,7 @@
 
     .right-button {
         top: 50%;
-        right: 20px;
+        right: 15px;
 
         >img {
             transform: rotate(90deg);
@@ -57,4 +58,29 @@
 
 
 
-// @media (max-width: v.$breakpoint-mobile) {
+@media (max-width: v.$breakpoint-mobile) {
+
+    .slideshow {
+        >img {
+            height: 255px;
+        }
+        button {
+            >img {
+                width: 12px;
+                height: 20px;
+            }
+        }
+
+        .left-button {
+            left: 5px;
+        }
+
+        .right-button {
+            right: 5px;
+        }
+
+        p {
+            display: none;
+        }
+    }
+}

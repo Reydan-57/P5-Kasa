@@ -5,7 +5,7 @@ h1 {
 }
 
 .slideshow {
-   margin-bottom: 30px;
+    margin-bottom: 30px;
 }
 
 .secondary-accommodation-container {
@@ -17,11 +17,6 @@ h1 {
         display: flex;
         justify-content: space-between;
     }
-
-    // .accommodation-content {
-        
-
-    // }
 
     h1 {
         font-size: 36px;
@@ -47,8 +42,51 @@ h1 {
 
     .collapse {
         width: 100%;
+
+        .collapse-header {
+            font-size: 18px;
+        }
     }
 }
 
 
-// @media (max-width: v.$breakpoint-mobile) 
+@media (max-width: v.$breakpoint-mobile) {
+
+    .secondary-accommodation-container {
+
+        .accommodation-header-content,
+        .accommodation-content {
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .accommodation-header-content {
+            position: relative;
+            .host-container {
+                position: absolute;
+                right: 0;
+                top: 220%;
+            }
+        }
+
+        h1 {
+            font-size: 18px;
+        }
+
+        .accommodation-info p {
+            font-size: 14px;
+        }
+    }
+
+    .accommodation-collapse {
+        margin-top: 20px;
+        flex-direction: column;
+        gap: 20px;
+
+        .collapse {
+            .collapse-header {
+                font-size: 13px;
+            }
+        }
+    }
+}

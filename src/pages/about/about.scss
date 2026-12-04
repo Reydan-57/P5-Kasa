@@ -9,9 +9,17 @@
 
 @media (max-width: v.$breakpoint-mobile) {
 
+    .container {
+        margin-bottom: 19px;
+    }
+
     .about-collapse {
         margin: 0;
-        margin-top: 29px;
+        margin-top: 19px;
         gap: 20px;
+    }
+
+    .about-collapse>header {
+        margin-bottom: 19px;
     }
 }

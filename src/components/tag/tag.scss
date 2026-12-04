@@ -10,7 +10,20 @@
     background-color: v.$primary-color;
     color: white;
     padding: 5px 10px;
-    border-radius: 10px;
+    border-radius: 5px;
     font-size: 14px;
     font-weight: 700;
+}
+
+@media (max-width: v.$breakpoint-mobile) {
+    .tag-container {
+        gap: 5px;
+    }
+
+    .tag {
+        font-size: 10px;
+        padding: 3px 6px;
+        line-height: 1.43;
+
+    }
 }

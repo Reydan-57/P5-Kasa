@@ -6,7 +6,7 @@
     gap: 50px 60px;
     background-color: #F6f6f6;
     border-radius: 25px;
-    padding: 56px 50px;
+    padding: 56px 50px 43px 50px;
     margin-top: 43px;
 
     .card-link {
@@ -46,6 +46,8 @@
         .card-link {
             .card {
                 min-height: 255px;
+                h2 {
+                    margin-bottom: 15px;                }
             }
         }
     }

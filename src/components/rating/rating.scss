@@ -18,3 +18,14 @@
     align-items: flex-end;
     gap: 10px;
 }
+
+@media (max-width: v.$breakpoint-mobile) {
+    .star-filled, .star, .fa-star {
+        width: 14px;
+        height: 14px;
+    }
+
+    .rating {
+        gap: 5px;
+    }
+}

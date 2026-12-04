@@ -6,7 +6,7 @@ import { Suspense } from 'react';
 
 function Home() {
     const { accommodations } = useLoaderData();
-    const tableau = Array.from({ length: 6 });
+    const tableau = Array.from({ length: 8 });
     return (
         <div>
             <Banner

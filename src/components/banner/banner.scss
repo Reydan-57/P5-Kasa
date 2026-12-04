@@ -1,6 +1,9 @@
 @use "../../styles/variables" as v;
 
 .banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: auto;
     height: auto;
     min-height: 223px;
@@ -22,13 +25,10 @@
     }
 
     h1 {
-        text-align: center;
-        padding: 78px 0;
         font-size: 48px;
         font-weight: 700;
         color: #FFFFFF;
         line-height: 1.43;
-        margin: 0;
     }
 }
 

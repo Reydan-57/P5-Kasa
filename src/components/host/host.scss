@@ -22,3 +22,20 @@
         object-fit: cover;
     }
 }
+
+@media (max-width: v.$breakpoint-mobile) {
+    .host-container {
+        gap: 10px;
+
+        .host-name {
+            p {
+                font-size: 14px;
+            }
+        }
+
+        .host-picture {
+            width: 32px;
+            height: 32px;
+        }
+    }
+}
