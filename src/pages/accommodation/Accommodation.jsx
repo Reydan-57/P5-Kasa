@@ -1,21 +1,15 @@
-import accommodations from '../../data/accommodations.json';
-import { useParams } from 'react-router-dom';
-import NotFound from '../not_found/NotFound.jsx';
+import { useLoaderData } from 'react-router-dom';
 import Slideshow from '../../components/slideshow/Slideshow.jsx';
-import './accommodation.scss'
+import './Accommodation.scss'
 import Collapse from '../../components/collapse/Collapse.jsx';
 import Tag from '../../components/tag/Tag.jsx';
 import Rating from '../../components/rating/Rating.jsx';
 import Host from '../../components/host/Host.jsx';
 
 function Accommodation() {
-    const { id } = useParams();
-    const accommodation = accommodations.find((accommodation) => accommodation.id === id);
+    const { accommodation } = useLoaderData();
+    console.log(accommodation);
     const equipments = accommodation ? accommodation.equipments : [];
-
-    if (!accommodation) {
-        return <NotFound />;
-    }
 
     return (
         <div className='primary-accommodation-container'>

@@ -1,4 +1,4 @@
-import './host.scss'
+import './Host.scss'
 
 function Host({ accommodation }) {
     const hostName = accommodation.host.name;

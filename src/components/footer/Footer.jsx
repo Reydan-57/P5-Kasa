@@ -1,5 +1,5 @@
 import logoWhite from '../../assets/logo_wh.svg';
-import './footer.scss'
+import './Footer.scss'
 
 function Footer() {
     return (

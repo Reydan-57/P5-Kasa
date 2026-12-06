@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import './not_found.scss'
+import './Not_found.scss'
 
 function NotFound() {
     return (

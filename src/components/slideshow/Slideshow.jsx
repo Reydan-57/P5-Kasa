@@ -1,5 +1,5 @@
 import { useState } from "react"
-import './slideshow.scss'
+import './Slideshow.scss'
 import arrow from '../../assets/arrow.svg'
 
 

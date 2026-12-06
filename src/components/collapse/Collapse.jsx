@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import arrow from '../../assets/arrow.svg'
-import './collapse.scss'
+import './Collapse.scss'
 
 function Collapse({ title, content }) {
     const [isOpen, setIsOpen] = useState(false);

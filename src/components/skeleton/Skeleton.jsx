@@ -1,4 +1,4 @@
-import './skeleton.scss'
+import './Skeleton.scss'
 
 function Skeleton() {
     return(
