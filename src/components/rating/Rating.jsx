@@ -1,16 +1,14 @@
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faStar } from '@fortawesome/free-solid-svg-icons';
+import starIcon from '../../assets/star.webp';
 import './Rating.scss';
 
 function Rating({ accommodation }) {
-    const starIcon = <FontAwesomeIcon icon={faStar} />;
     const rating = accommodation.rating;
     const stars = [];
 
     for (let i = 1; i <= 5; i++) {
         stars.push(
             <span aria-hidden="true" key={i} className={i <= rating ? "star-filled" : "star"}>
-                {starIcon}
+                <img src={starIcon} alt="" />
             </span>
         );
     }

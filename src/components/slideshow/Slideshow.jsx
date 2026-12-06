@@ -1,6 +1,6 @@
 import { useState } from "react"
 import './Slideshow.scss'
-import arrow from '../../assets/arrow.svg'
+import arrow from '../../assets/slide_arrow.webp'
 
 
 function Slideshow({ pictures }) {

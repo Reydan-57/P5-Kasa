@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import arrow from '../../assets/arrow.svg'
+import arrow from '../../assets/arrow.webp';
 import './Collapse.scss'
 
 function Collapse({ title, content }) {

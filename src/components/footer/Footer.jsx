@@ -1,4 +1,4 @@
-import logoWhite from '../../assets/logo_wh.svg';
+import logoWhite from '../../assets/logo_wh.webp';
 import './Footer.scss'
 
 function Footer() {

@@ -1,16 +1,8 @@
 @use "../../styles/variables" as v;
 
-.star-filled, .star, .fa-star {
-    width: 24px;
-    height: 24px;
-}
-
-.star-filled {
-    color: v.$primary-color;
-}
 
 .star {
-    color: #E3E3E3;
+   filter: brightness(0) saturate(100%) invert(96%) sepia(0%) saturate(148%) hue-rotate(149deg) brightness(94%) contrast(98%);;
 }
 
 .rating {
@@ -20,9 +12,11 @@
 }
 
 @media (max-width: v.$breakpoint-mobile) {
-    .star-filled, .star, .fa-star {
+    .star-filled, .star {
+        >img {
         width: 14px;
         height: 14px;
+        }
     }
 
     .rating {
