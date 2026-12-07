@@ -34,11 +34,17 @@
 }
 
 .collapse-content {
+    display: grid;
+    grid-template-rows: 0fr;
     background-color: rgba(246, 246, 246, 0.45);
-    max-height: 0;
     overflow: hidden;
     opacity: 0;
-    transition: max-height 0.4s ease, opacity 0.4s ease;
+    transition: grid-template-rows 0.4s ease, opacity 0.4s ease;
+
+    .collapse-inner {
+        min-height: 0;
+        overflow: hidden;
+    }
 
     p,
     ul {
@@ -51,9 +57,8 @@
     }
 
     &.open {
-        max-height: 300px;
+        grid-template-rows: 1fr;
         opacity: 1;
-        flex-grow: 1;
     }
 }
 
@@ -75,11 +80,6 @@
             ul {
                 font-size: 12px;
                 padding: 13px 20px 20px 20px;
-            }
-
-            &.open {
-                max-height: 400px;
-
             }
         }
     }

@@ -13,7 +13,9 @@ function Collapse({ title, content }) {
                 </button>
             </h3>
             <div className={`collapse-content ${isOpen ? 'open' : ''}`}>
-                {content}
+                <div className="collapse-inner">
+                    {content}
+                </div>
             </div>
         </div>
     );

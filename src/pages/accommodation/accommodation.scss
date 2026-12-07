@@ -1,44 +1,56 @@
 @use "../../styles/variables" as v;
 
-h1 {
-    margin: 0;
-}
-
 .slideshow {
     margin-bottom: 30px;
 }
 
-.secondary-accommodation-container {
-    display: flex;
-    flex-direction: column;
+.accommodation-details {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+        "info host"
+        "tag rating"
+        "collapse collapse";
+    row-gap: 20px;
+    column-gap: 20px;
+    align-items: center;
 
-    .accommodation-header-content,
-    .accommodation-content {
-        display: flex;
-        justify-content: space-between;
+    .host-container {
+        grid-area: host;
+        justify-self: end;
+    }
+
+    .rating {
+        grid-area: rating;
+        justify-self: end;
     }
 
     h1 {
+        margin: 0;
         font-size: 36px;
         font-weight: 500;
         color: v.$primary-color;
     }
 
-    .accommodation-info p {
-        font-size: 18px;
-        font-weight: 500;
-        color: #000000;
+    .accommodation-info {
+        grid-area: info;
+
+        >p {
+            font-size: 18px;
+            font-weight: 500;
+            color: #000000;
+        }
     }
 
     .accommodation-tag {
-        margin-top: 20px;
+        grid-area: tag;
     }
 }
 
 .accommodation-collapse {
+    grid-area: collapse;
     display: flex;
     gap: 76px;
-    margin-top: 24px;
 
     .collapse {
         width: 100%;
@@ -52,22 +64,15 @@ h1 {
 
 @media (max-width: v.$breakpoint-mobile) {
 
-    .secondary-accommodation-container {
-
-        .accommodation-header-content,
-        .accommodation-content {
-            flex-direction: column;
-            gap: 24px;
-        }
-
-        .accommodation-header-content {
-            position: relative;
-            .host-container {
-                position: absolute;
-                right: 0;
-                top: 220%;
-            }
-        }
+    .accommodation-details {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "info info"
+            "tag tag"
+            "rating host"
+            "collapse collapse";
+        row-gap: 16px;
+        column-gap: 10px;
 
         h1 {
             font-size: 18px;
@@ -79,7 +84,6 @@ h1 {
     }
 
     .accommodation-collapse {
-        margin-top: 20px;
         flex-direction: column;
         gap: 20px;
 

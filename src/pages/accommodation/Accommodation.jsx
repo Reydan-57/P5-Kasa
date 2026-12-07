@@ -12,20 +12,16 @@ function Accommodation() {
     const equipments = accommodation ? accommodation.equipments : [];
 
     return (
-        <div className='primary-accommodation-container'>
+        <div className='accommodation-container'>
             <Slideshow pictures={accommodation.pictures} />
-            <div className='secondary-accommodation-container'>
-                <div className='accommodation-header-content'>
-                    <div className='accommodation-info'>
-                        <h1>{accommodation.title}</h1>
-                        <p>{accommodation.location}</p>
-                    </div>
-                    <Host accommodation={accommodation} />
+            <div className='accommodation-details'>
+                <div className='accommodation-info'>
+                    <h1>{accommodation.title}</h1>
+                    <p>{accommodation.location}</p>
                 </div>
-                <div className='accommodation-content'>
-                    <Tag className="accommodation-tag" accommodation={accommodation} />
-                    <Rating accommodation={accommodation} />
-                </div>
+                <Host className="accommodation-host" accommodation={accommodation} />
+                <Tag className="accommodation-tag" accommodation={accommodation} />
+                <Rating accommodation={accommodation} />
                 <div className='accommodation-collapse'>
                     <Collapse
                         title="Description"
