@@ -1,6 +1,6 @@
 @use "../../styles/variables" as v;
 
-header {
+.main-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -30,7 +30,7 @@ header {
 }
 
 @media (max-width: v.$breakpoint-mobile) {
-    header {
+    .main-header {
         margin-bottom: 27px;
 
         img {
@@ -41,6 +41,7 @@ header {
             gap: 26px;
 
             a {
+                text-transform: uppercase;
                 font-size: 12px;
             }
         }

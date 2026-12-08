@@ -8,8 +8,7 @@ import Host from '../../components/host/Host.jsx';
 
 function Accommodation() {
     const { accommodation } = useLoaderData();
-    console.log(accommodation);
-    const equipments = accommodation ? accommodation.equipments : [];
+    const equipments = accommodation.equipments;
 
     return (
         <div className='accommodation-container'>
@@ -19,7 +18,7 @@ function Accommodation() {
                     <h1>{accommodation.title}</h1>
                     <p>{accommodation.location}</p>
                 </div>
-                <Host className="accommodation-host" accommodation={accommodation} />
+                <Host accommodation={accommodation} />
                 <Tag className="accommodation-tag" accommodation={accommodation} />
                 <Rating accommodation={accommodation} />
                 <div className='accommodation-collapse'>

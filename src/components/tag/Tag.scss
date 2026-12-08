@@ -9,8 +9,11 @@
 .tag {
     background-color: v.$primary-color;
     color: white;
+    min-width: 115px;
     padding: 5px 10px;
+    box-sizing: border-box;
     border-radius: 5px;
+    text-align: center;
     font-size: 14px;
     font-weight: 700;
 }
@@ -21,8 +24,9 @@
     }
 
     .tag {
-        font-size: 10px;
+        min-width: 84px;
         padding: 3px 6px;
+        font-size: 10px;
         line-height: 1.43;
 
     }

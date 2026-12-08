@@ -37,7 +37,7 @@
 
 @media (max-width: v.$breakpoint-mobile) {
     .card-container {
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 335px), 1fr));
+        grid-template-columns: 1fr;
         padding: 0;
         gap: 20px;
         background: none;

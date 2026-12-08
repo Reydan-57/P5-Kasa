@@ -5,7 +5,7 @@ import './Header.scss'
 function Header() {
     const location = useLocation()
     return (
-        <header>
+        <header className="main-header">
             <img src={logo} alt="Logo Kasa" />
             <nav>
                 <Link className={`${location.pathname === '/' ? 'active' : ''}`} to="/">Accueil</Link>

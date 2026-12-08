@@ -13,7 +13,7 @@ function Collapse({ title, content }) {
                 </button>
             </h3>
             <div className={`collapse-content ${isOpen ? 'open' : ''}`}>
-                <div className="collapse-inner">
+                <div className="collapse-inner" aria-hidden={!isOpen}>
                     {content}
                 </div>
             </div>

@@ -6,7 +6,9 @@ function About() {
     return (
         <div>
             <Banner
+                title="À propos de Kasa"
                 className="banner-about"
+                titleClassName="sr-only"
             />
             <div className="about-collapse">
                 <Collapse

@@ -2,24 +2,26 @@
 
 
 .star {
-   filter: brightness(0) saturate(100%) invert(96%) sepia(0%) saturate(148%) hue-rotate(149deg) brightness(94%) contrast(98%);;
+    filter: brightness(0) saturate(100%) invert(96%) sepia(0%) saturate(148%) hue-rotate(149deg) brightness(94%) contrast(98%);
 }
 
 .rating {
     display: flex;
     align-items: flex-end;
-    gap: 10px;
+    gap: 16px;
 }
 
 @media (max-width: v.$breakpoint-mobile) {
-    .star-filled, .star {
+
+    .star-filled,
+    .star {
         >img {
-        width: 14px;
-        height: 14px;
+            width: 14px;
+            height: 14px;
         }
     }
 
     .rating {
-        gap: 5px;
+        gap: 7px;
     }
 }

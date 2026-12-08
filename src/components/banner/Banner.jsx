@@ -1,10 +1,10 @@
 import './Banner.scss'
 
-function Banner({ title, className }) {
+function Banner({ title, className, titleClassName }) {
     return (
         <div
             className={`banner ${className || ''}`}>
-            {title && <h1>{title}</h1>}
+            {title && <h1 className={titleClassName || ''}>{title}</h1>}
         </div>
     );
 }
