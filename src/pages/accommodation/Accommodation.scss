@@ -1,7 +1,9 @@
 @use "../../styles/variables" as v;
 
-.slideshow {
-    margin-bottom: 30px;
+.accommodation-container {
+    .slideshow {
+        margin-bottom: 30px;
+    }
 }
 
 .accommodation-details {
