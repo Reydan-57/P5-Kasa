@@ -10,17 +10,20 @@ button {
     font-family: inherit;
 }
 
-h3, p, ul {
+h3,
+p,
+ul {
     margin: 0;
 }
 
-p, ul {
+p,
+ul {
     color: #000000;
     line-height: 1.43;
 }
 
 .container {
-    margin: 45px 100px 50px 100px;
+    margin: 45px clamp(20px, calc(11.9vw - 71.4px), 100px) 50px;
 }
 
 @media (max-width: v.$breakpoint-mobile) {
